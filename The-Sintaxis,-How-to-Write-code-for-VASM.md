@@ -24,3 +24,9 @@
 
 - INSTRUCTION REG REG/NUM REG/NUMBER
     - in  the third word, (reg/num)
+
+### Use of RAM instructions Interrupts and Jumps (mov instructions and maths are less confusing)
+- RAM INSTRUCTIONS
+    - STR (STORE DATA) → for store the register ax at a position pointed to by the register bx in VASM we write "STR BX REG AX" so the second operand (bx) is the register who points to the RAM position and the fourth operand says the register with the data to store.
+    - LOA (LOAD DATA) → for load the ram position pointed to by the register ax at the register bx we write "LOA BX REG AX" so the second operand bx says in wich register the data is stored and the last operand (ax) is the register who point to the ram position.
+- JUMPS 
