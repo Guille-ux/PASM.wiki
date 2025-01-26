@@ -4,4 +4,4 @@ In this Wiki i'm going to post new features or how to write code in PASM, curios
 
 #### THE MOST IMPORTANT POST
 
-- [How to write programs for VASM](https://github.com/Guille-ux/VASM/wiki/The-Sintaxis,-How-to-Write-code-for-PASM)
+- [How to write programs for PASM](https://github.com/Guille-ux/VASM/wiki/The-Sintaxis,-How-to-Write-code-for-PASM)
